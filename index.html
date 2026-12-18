@@ -4,7 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>주민이 선생님</title>
-<meta name="claude:search" content="연제구 평생학습 재능 나눔 플랫폼 '주민이 선생님'의 홈페이지 시안입니다. 주민이 강좌를 찾아 신청하고, 듣고 싶은 강좌에 표를 모으고, 직접 강좌를 제안할 수 있습니다. 노란 바탕에 동네 교실 일러스트가 있는 따뜻한 지역 커뮤니티 사이트로, 큰 글씨 모드를 지원합니다.">
+<meta name="claude:search" content="연제구 평생학습 재능 나눔 플랫폼 '주민이 선생님' 홈페이지입니다. 주민이 강좌를 찾아 신청하고, 듣고 싶은 강좌에 표를 모으고, 직접 강좌를 제안할 수 있습니다. 노란 바탕에 동네 교실 일러스트가 있는 따뜻한 지역 커뮤니티 사이트로, 큰 글씨 모드를 지원합니다.">
+<meta name="description" content="연제구 주민 누구나 선생님이 되고 학생이 되는 평생학습 재능 나눔 플랫폼. 우리 동네 이웃 강좌를 찾아 신청하고, 듣고 싶은 강좌를 제안해 보세요.">
+<meta property="og:title" content="주민이 선생님 · 연제구 평생학습">
+<meta property="og:description" content="이웃에게 배우고, 이웃에게 가르쳐요. 연제구 주민 재능 나눔 강좌를 찾아 신청하세요.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -133,7 +136,7 @@ dialog h3{font-size:1.5rem}
 <body>
 <header>
   <div class="wrap">
-    <a class="logo" href="#top">주민이 선생님 <small>연제구 평생학습 · 시안</small></a>
+    <a class="logo" href="#top">주민이 선생님 <small>연제구 평생학습</small></a>
     <nav aria-label="주요 메뉴">
       <a href="#courses">강좌 찾기</a>
       <a href="#wish">개설 대기</a>
@@ -156,7 +159,6 @@ dialog h3{font-size:1.5rem}
         <a class="btn sub" href="#propose">내가 강좌 열기</a>
       </div>
       <div class="stats" id="stats"></div>
-      <p class="note">화면의 강좌, 강사, 숫자는 모두 예시입니다.</p>
     </div>
     <div class="art" aria-hidden="true">
       <svg viewBox="0 0 560 420" role="img">
@@ -317,9 +319,12 @@ dialog h3{font-size:1.5rem}
   <div class="wrap">
     <div>
       <h3>주민이 선생님</h3>
-      <p>연제구 평생학습 재능 나눔 플랫폼 디자인 시안</p>
+      <p>연제구 평생학습 재능 나눔 플랫폼</p>
     </div>
-    <p>신청 시 받은 이름과 연락처는 강좌 안내 연락에만 사용합니다.</p>
+    <div>
+      <p><a href="privacy.html"><b>개인정보 처리방침</b></a></p>
+      <p>신청 시 받은 이름과 연락처는 강좌 안내 연락에만 사용합니다.</p>
+    </div>
   </div>
 </footer>
 
@@ -329,7 +334,7 @@ dialog h3{font-size:1.5rem}
     <p class="meta" id="dsub"></p>
     <label>이름<input id="d-name" maxlength="20" autocomplete="name"></label>
     <label>연락처<input id="d-phone" type="tel" inputmode="tel" maxlength="13" placeholder="010-0000-0000" autocomplete="tel"></label>
-    <label class="agree"><input type="checkbox" id="d-ok"> 강좌 안내 연락을 위해 이름과 연락처를 수집하는 데 동의합니다. 정보는 강좌가 끝나면 파기합니다.</label>
+    <label class="agree"><input type="checkbox" id="d-ok"> <span>[필수] 개인정보 수집·이용에 동의합니다.<br>수집 항목: 이름, 연락처 · 목적: 강좌 안내 연락 · 보유 기간: 강좌 종료 후 지체 없이 파기. 동의하지 않으면 신청할 수 없습니다. <a href="privacy.html" target="_blank" rel="noopener">자세히 보기</a></span></label>
     <p class="err" id="derr" role="alert"></p>
     <div class="row">
       <button class="btn ghost" type="button" id="dcancel">닫기</button>

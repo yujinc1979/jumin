@@ -4,6 +4,7 @@
 
 ```
 index.html           화면 전체 (HTML + CSS + JS, Supabase 연결 코드 포함)
+privacy.html         개인정보 처리방침 (○○○ 빈칸은 운영 기관이 채워야 함)
 supabase/schema.sql  테이블, 보안 정책(RLS), 함수, 예시 데이터
 ```
 

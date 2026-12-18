@@ -350,8 +350,8 @@ dialog h3{font-size:1.5rem}
    데이터 보호는 supabase/schema.sql 의 RLS 정책이 담당합니다.
    둘 다 비워 두면 예시 데이터로 동작하는 '데모 모드'가 됩니다.
    ========================================================= */
-const SUPABASE_URL = '';       // 예: 'https://abcd1234.supabase.co'
-const SUPABASE_ANON_KEY = '';  // 예: 'eyJhbGciOi...'
+const SUPABASE_URL = 'https://ugomtaohruvndhicmviw.supabase.co';
+const SUPABASE_ANON_KEY = 'sb_publishable_vz9f4E2kg0z3wE3yWJm58Q_AVuDTnd2'; // publishable(공개용) 키
 
 const GOAL = 8; // '듣고 싶어요'가 이만큼 모이면 개설 확정
 const CATS=['전체','디지털','공예','요리','건강','언어','인문','가족'];
@@ -565,7 +565,8 @@ async function start(d){
   document.documentElement.classList.toggle('big',M.big);$('bigbtn').setAttribute('aria-pressed',M.big);
   keep();
   window.claude?.hot?.snapshot?.(()=>S);
-  if(!db)banner('데모 모드: Supabase 연결 정보가 없어 예시 데이터로 동작해요. 새로고침하면 처음으로 돌아갑니다.');
+  if(!db&&SUPABASE_URL&&SUPABASE_ANON_KEY)banner('Supabase 라이브러리를 불러오지 못해 예시 데이터로 보여주고 있어요. 인터넷 연결을 확인하고 새로고침해 주세요.',true);
+  else if(!db)banner('데모 모드: Supabase 연결 정보가 없어 예시 데이터로 동작해요. 새로고침하면 처음으로 돌아갑니다.');
   render();
   try{await load()}catch(e){console.error(e);banner('데이터를 불러오지 못했어요. Supabase 주소·키와 schema.sql 실행 여부를 확인해 주세요. ('+(e.message||e)+')',true)}
   loading=false;render();
